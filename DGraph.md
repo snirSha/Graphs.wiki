@@ -20,6 +20,6 @@ Other functions:
 
 
 
-![image](https://user-images.githubusercontent.com/46107190/71549103-8df00b00-29c0-11ea-9428-b032b79c2430.png)
+![image](https://user-images.githubusercontent.com/46107190/71549118-cb549880-29c0-11ea-94cd-18cdf821f816.png)
 
   
